@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where's My Stuff? Find anything at home by photo</title>
+<meta name="description" content="Take one photo of a drawer. Weeks later, type what you need and see exactly where it is. Works on your phone, without an account.">
+<link rel="canonical" href="https://lewsh.github.io/wheres-my-stuff/">
+<meta property="og:url" content="https://lewsh.github.io/wheres-my-stuff/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Where's My Stuff? Find anything at home by photo">
+<meta property="og:description" content="Take one photo of a drawer. Weeks later, type what you need and see exactly where it is. Works on your phone, without an account.">
+<meta property="og:image" content="https://lewsh.github.io/wheres-my-stuff/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#D9E7EC">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preload" href="assets/fonts/bitter-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/search.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="brand" href="./"><img src="assets/icon-192.png" width="32" height="32" alt="">Where's My Stuff?</a>
+<a class="try" href="play/">Try it in the browser</a>
+</header>
+<main id="main">
+
+<section class="hero">
+<div class="ask">
+<p class="lead"><span>You know you own it.</span> <span>You just don't know where it is.</span></p>
+<h1><label for="q">Where's my</label></h1>
+<form id="search" role="search" autocomplete="off">
+<div class="field">
+<div class="typed"><span class="sizer" data-v="electrical tape"><input id="q" name="q" type="text" value="electrical tape" readonly enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="60" placeholder="scissors, tape measure, that blue thing…" size="1"></span><span class="mark" aria-hidden="true">?</span></div>
+<button type="submit" aria-label="Search" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button>
+</div>
+</form>
+<ul class="words" id="words" aria-label="Words to try" hidden>
+<li><button type="button">scissors</button></li>
+<li><button type="button">wrench</button></li>
+<li><button type="button">iron</button></li>
+<li><button type="button">rope</button></li>
+<li><button type="button">passport</button></li>
+</ul>
+</div>
+<div class="found dark" id="found">
+<div class="stage" id="stage" role="img" aria-label="Photo of Black toolbox, with a frame on electrical tape">
+<div class="canvas" data-photo="toolbox"><img src="assets/toolbox-hero.webp" width="1440" height="960" alt="" fetchpriority="high"><div class="lit"></div></div>
+<div class="none" id="none" hidden><strong></strong><span></span></div>
+</div>
+<div class="answer dark pulled">
+<p class="kind" id="kind">Best match</p>
+<p class="where" id="where">Black toolbox</p>
+<p class="in" id="in">in Garage</p>
+<p class="thing" id="thing">Electrical tape</p>
+</div>
+</div>
+<p class="vh" id="live" aria-live="polite" aria-atomic="true"></p>
+</section>
+
+<section aria-labelledby="how">
+<div class="front sage pulled">
+<h2 id="how">Open. Snap. Close.</h2>
+<p>One photo of a full drawer is enough. You type nothing.</p>
+</div>
+<picture><source media="(max-width: 37.5rem)" srcset="assets/photos/kitchen1-720.webp" width="720" height="960"><img class="wide" src="assets/photos/kitchen1.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="A kitchen drawer full of chopsticks, forks, knives and scissors, seen from above."></picture>
+<div class="pair">
+<div class="step">
+<h3>Carry on.</h3>
+<p>The app looks for the things in the photo and reads the words printed on them, on your phone.</p>
+<img class="screen shot-place" src="assets/place-light.webp" width="786" height="1480" loading="lazy" decoding="async" alt="App screen: the photo of the black toolbox and the list of things found in it, starting with electrical tape.">
+</div>
+<div class="step">
+<h3>Ask.</h3>
+<p>Any words, any of six languages, spelling mistakes included. The lamp falls on the thing, and the place is written under it.</p>
+<img class="screen shot-home" src="assets/screens/home.webp" width="786" height="1704" loading="lazy" decoding="async" alt="App screen: the question Where&#39;s my electrical tape, above the photos of the rooms.">
+</div>
+</div>
+</section>
+
+<section aria-labelledby="honest">
+<div class="front sky pulled">
+<h2 id="honest">It tells you how sure it is.</h2>
+</div>
+<div class="honest">
+<ul class="sure">
+<li><span class="crop scissors" aria-hidden="true"><img src="assets/photos/sewing-720.webp" width="720" height="522" loading="lazy" alt=""><i></i></span><p><strong>"Here it is"</strong> you confirmed it yourself.</p></li>
+<li><span class="crop tape" aria-hidden="true"><img src="assets/toolbox-hero.webp" width="1440" height="960" loading="lazy" alt=""><i></i></span><p><strong>"Best match"</strong> it looks right.</p></li>
+<li><span class="crop guitar" aria-hidden="true"><img src="assets/photos/workshop-720.webp" width="720" height="540" loading="lazy" alt=""><i></i></span><p><strong>"Looks similar"</strong> it may not be.</p></li>
+</ul>
+<div class="seen">
+<p>And when your newest photo no longer shows a thing, it says where it was last seen. It never deletes it.</p>
+<img class="screen shot-report" src="assets/screens/report.webp" width="786" height="1704" loading="lazy" decoding="async" alt="App screen: a drawer before and now, with the things that are not in the new photo.">
+</div>
+</div>
+</section>
+
+<section aria-labelledby="moving">
+<div class="front terracotta pulled">
+<h2 id="moving">Forty boxes. One question.</h2>
+</div>
+<div class="moving">
+<p>Number them, print the labels, stick them on. Point the camera at a label and see what is inside, without cutting the tape. The code on the label is a random name: it tells a stranger nothing.</p>
+<div class="boxes">
+<img class="screen shot-moving" src="assets/screens/moving.webp" width="786" height="1704" loading="lazy" decoding="async" alt="App screen: three numbered moving boxes, two of them packed.">
+<img class="screen shot-labels" src="assets/screens/labels.webp" width="786" height="1704" loading="lazy" decoding="async" alt="App screen: a sheet of QR labels for the three boxes.">
+</div>
+</div>
+</section>
+
+<section class="private dark pulled" aria-labelledby="private">
+<h2 id="private">The inside of your home is nobody's business.</h2>
+<p>No account. No server. No ads. No statistics. The Android app does not even ask for the internet permission. Lock it with your face or your finger. Delete everything with one button.</p>
+</section>
+
+<section aria-labelledby="price">
+<div class="front plywood pulled">
+<h2 id="price">Free, or paid once.</h2>
+</div>
+<ul class="prices">
+<li><strong>Free</strong> <span>50 photos, 3 moving boxes, unlimited searches and exports.</span></li>
+<li><strong>Plus, $19.99 once</strong> <span>no limits.</span></li>
+<li><strong>Moving Pass, $7.99 once</strong> <span>no limits on moving boxes.</span></li>
+</ul>
+<p class="fine">No subscription. (Prices in the US. Your store shows yours.)</p>
+</section>
+
+<section aria-labelledby="questions">
+<div class="front mint pulled">
+<h2 id="questions">Questions</h2>
+</div>
+<div class="faq">
+<div><h3>Do I have to list what I own?</h3><p>No. Take photos. You can add or correct a name with one tap when you want to.</p></div>
+<div><h3>What does it miss?</h3><p>Small things, covered things, unusual things. In our test on 12 crowded photos, the first frame shown was on the right thing about 3 times out of 4, and one of the first three was about 9 times out of 10. It was measured on a computer with photos taken by strangers, so treat it as an indication.</p></div>
+<div><h3>Does it work without a connection?</h3><p>Yes, all of it.</p></div>
+<div><h3>Where are my photos?</h3><p>On your phone. If you use your phone's own backup, they are in it, and you can leave them out in Settings.</p></div>
+<div><h3>What if I change phone?</h3><p>Save a backup file, with a password if you like, and open it on the new one. iPhone and Android read each other's.</p></div>
+<div><h3>Why is the app large?</h3><p>The part that recognizes things is inside it. That is why your photos do not have to go anywhere.</p></div>
+<div><h3>When can I get it?</h3><p>iPhone first. The Android version is built and will follow.</p></div>
+</div>
+</section>
+
+<section class="end dark pulled" aria-labelledby="end">
+<h2 id="end">Which drawer first?</h2>
+<div class="go">
+<a class="button" href="play/">Try it in the browser</a>
+<span>Coming to the App Store.</span>
+</div>
+</section>
+</main>
+<footer>
+<ul>
+<li><a href="privacy/">Privacy</a></li>
+<li><a href="terms/">Terms</a></li>
+<li><a href="support/">Support</a></li>
+<li><a href="credits/">Photo credits</a></li>
+</ul>
+<p>© 2026 Nestyx</p>
+</footer>
+</body>
+</html>

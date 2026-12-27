@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lewsh.github.io/wheres-my-stuff/sitemap.xml

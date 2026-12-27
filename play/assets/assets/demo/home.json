@@ -1,0 +1,364 @@
+{
+ "places": [
+  {
+   "id": "demo-kitchen",
+   "kind": "room",
+   "color": 0,
+   "name": {
+    "en": "Kitchen",
+    "it": "Cucina",
+    "es": "Cocina",
+    "fr": "Cuisine",
+    "de": "Küche",
+    "pt": "Cozinha"
+   }
+  },
+  {
+   "id": "demo-knives",
+   "parent": "demo-kitchen",
+   "kind": "drawer",
+   "color": 0,
+   "name": {
+    "en": "Drawer by the stove",
+    "it": "Cassetto vicino ai fornelli",
+    "es": "Cajón junto a la cocina",
+    "fr": "Tiroir près de la cuisinière",
+    "de": "Schublade am Herd",
+    "pt": "Gaveta ao lado do fogão"
+   }
+  },
+  {
+   "id": "demo-cutlery",
+   "parent": "demo-kitchen",
+   "kind": "drawer",
+   "color": 0,
+   "sort": 1,
+   "name": {
+    "en": "Cutlery drawer",
+    "it": "Cassetto delle posate",
+    "es": "Cajón de los cubiertos",
+    "fr": "Tiroir à couverts",
+    "de": "Besteckschublade",
+    "pt": "Gaveta dos talheres"
+   }
+  },
+  {
+   "id": "demo-bedroom",
+   "kind": "room",
+   "color": 2,
+   "sort": 2,
+   "name": {
+    "en": "Bedroom",
+    "it": "Camera da letto",
+    "es": "Dormitorio",
+    "fr": "Chambre",
+    "de": "Schlafzimmer",
+    "pt": "Quarto"
+   }
+  },
+  {
+   "id": "demo-closet",
+   "parent": "demo-bedroom",
+   "kind": "furniture",
+   "color": 2,
+   "name": {
+    "en": "Closet",
+    "it": "Armadio",
+    "es": "Armario",
+    "fr": "Placard",
+    "de": "Kleiderschrank",
+    "pt": "Armário"
+   }
+  },
+  {
+   "id": "demo-sewing",
+   "parent": "demo-closet",
+   "kind": "container",
+   "color": 2,
+   "name": {
+    "en": "Travel pouch",
+    "it": "Astuccio da viaggio",
+    "es": "Neceser de viaje",
+    "fr": "Trousse de voyage",
+    "de": "Reiseetui",
+    "pt": "Estojo de viagem"
+   }
+  },
+  {
+   "id": "demo-garage",
+   "kind": "room",
+   "color": 3,
+   "sort": 3,
+   "name": {
+    "en": "Garage",
+    "it": "Garage",
+    "es": "Garaje",
+    "fr": "Garage",
+    "de": "Garage",
+    "pt": "Garagem"
+   }
+  },
+  {
+   "id": "demo-toolbox",
+   "parent": "demo-garage",
+   "kind": "container",
+   "color": 3,
+   "name": {
+    "en": "Black toolbox",
+    "it": "Cassetta degli attrezzi nera",
+    "es": "Caja de herramientas negra",
+    "fr": "Caisse à outils noire",
+    "de": "Schwarzer Werkzeugkasten",
+    "pt": "Caixa de ferramentas preta"
+   }
+  },
+  {
+   "id": "demo-wall",
+   "parent": "demo-garage",
+   "kind": "shelf",
+   "color": 3,
+   "sort": 1,
+   "name": {
+    "en": "Tool wall",
+    "it": "Parete degli attrezzi",
+    "es": "Panel de herramientas",
+    "fr": "Mur à outils",
+    "de": "Werkzeugwand",
+    "pt": "Painel de ferramentas"
+   }
+  },
+  {
+   "id": "demo-bench",
+   "parent": "demo-garage",
+   "kind": "furniture",
+   "color": 3,
+   "sort": 2,
+   "name": {
+    "en": "Workbench",
+    "it": "Banco da lavoro",
+    "es": "Banco de trabajo",
+    "fr": "Établi",
+    "de": "Werkbank",
+    "pt": "Bancada"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "id": "demo-kitchen1",
+   "place": "demo-knives",
+   "file": "assets/demo/kitchen1.jpg",
+   "width": 1200,
+   "height": 1600,
+   "days": 9,
+   "regions": 100,
+   "offset": 0,
+   "items": [
+    {
+     "region": 56,
+     "concept": "scissors"
+    },
+    {
+     "region": 40,
+     "concept": "chopsticks"
+    },
+    {
+     "region": 7,
+     "concept": "fork"
+    },
+    {
+     "region": 15,
+     "concept": "kitchen knife"
+    }
+   ]
+  },
+  {
+   "id": "demo-kitchen2",
+   "place": "demo-cutlery",
+   "file": "assets/demo/kitchen2.jpg",
+   "width": 1600,
+   "height": 1068,
+   "days": 12,
+   "regions": 100,
+   "offset": 54000,
+   "items": [
+    {
+     "region": 2,
+     "concept": "fork"
+    },
+    {
+     "region": 5,
+     "concept": "spoon"
+    },
+    {
+     "region": 1,
+     "concept": "spoon"
+    }
+   ]
+  },
+  {
+   "id": "demo-closet",
+   "place": "demo-closet",
+   "file": "assets/demo/closet.jpg",
+   "width": 1200,
+   "height": 1600,
+   "days": 21,
+   "regions": 100,
+   "offset": 108000,
+   "items": [
+    {
+     "region": 0,
+     "concept": "clothes iron"
+    },
+    {
+     "region": 5,
+     "concept": "clothes hanger"
+    },
+    {
+     "region": 2,
+     "concept": "ironing board"
+    },
+    {
+     "region": 9,
+     "concept": "safe"
+    }
+   ]
+  },
+  {
+   "id": "demo-sewing",
+   "place": "demo-sewing",
+   "file": "assets/demo/sewing.jpg",
+   "width": 1600,
+   "height": 1160,
+   "days": 30,
+   "regions": 100,
+   "offset": 162000,
+   "items": [
+    {
+     "region": 0,
+     "concept": "scissors"
+    },
+    {
+     "region": 5,
+     "concept": "nail clippers"
+    },
+    {
+     "region": 3,
+     "concept": "tweezers"
+    },
+    {
+     "region": 8,
+     "concept": "buttons"
+    },
+    {
+     "region": 16,
+     "concept": "sewing thread"
+    }
+   ]
+  },
+  {
+   "id": "demo-toolbox",
+   "place": "demo-toolbox",
+   "file": "assets/demo/toolbox.jpg",
+   "width": 1600,
+   "height": 1067,
+   "days": 2,
+   "regions": 100,
+   "offset": 216000,
+   "items": [
+    {
+     "region": 25,
+     "concept": "electrical tape"
+    },
+    {
+     "region": 0,
+     "concept": "screwdriver"
+    },
+    {
+     "region": 3,
+     "concept": "screwdriver"
+    },
+    {
+     "region": 4,
+     "concept": "pliers"
+    },
+    {
+     "region": 17,
+     "concept": "wrench"
+    },
+    {
+     "region": 6,
+     "concept": "metal shears"
+    }
+   ]
+  },
+  {
+   "id": "demo-pegboard",
+   "place": "demo-wall",
+   "file": "assets/demo/pegboard.jpg",
+   "width": 1600,
+   "height": 1200,
+   "days": 6,
+   "regions": 100,
+   "offset": 270000,
+   "items": [
+    {
+     "region": 1,
+     "concept": "ear muffs"
+    },
+    {
+     "region": 96,
+     "concept": "hammer"
+    },
+    {
+     "region": 48,
+     "concept": "saw"
+    },
+    {
+     "region": 37,
+     "concept": "stuffed animal"
+    },
+    {
+     "region": 95,
+     "concept": "clamp"
+    },
+    {
+     "region": 47,
+     "concept": "staple gun"
+    }
+   ]
+  },
+  {
+   "id": "demo-workshop",
+   "place": "demo-bench",
+   "file": "assets/demo/workshop.jpg",
+   "width": 1600,
+   "height": 1200,
+   "days": 6,
+   "regions": 100,
+   "offset": 324000,
+   "items": [
+    {
+     "region": 26,
+     "concept": "rope"
+    },
+    {
+     "region": 28,
+     "concept": "shoes"
+    },
+    {
+     "region": 86,
+     "concept": "saw"
+    },
+    {
+     "region": 37,
+     "concept": "sled"
+    },
+    {
+     "region": 46,
+     "concept": "drill press"
+    }
+   ]
+  }
+ ]
+}

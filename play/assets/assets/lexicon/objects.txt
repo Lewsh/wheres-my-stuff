@@ -1,0 +1,393 @@
+# Things found in homes, in six languages.  en | it | es | fr | de | pt
+# First name is the label shown on screen, the others are synonyms for search. "~" starts a phrase describing the use.
+# The first English name is the stable key stored in the database: never change it, add synonyms instead.
+[tech]
+HDMI cable,hdmi lead,~connect monitor to computer | cavo HDMI,cavo del monitor,cavo della tv | cable HDMI,cable del monitor | câble HDMI,câble de l'écran | HDMI-Kabel,Monitorkabel | cabo HDMI,cabo do monitor
+USB-C cable,usb c cable,type c cable | cavo USB-C,cavo tipo c | cable USB-C,cable tipo c | câble USB-C | USB-C-Kabel | cabo USB-C,cabo tipo c
+USB cable,usb lead,printer cable | cavo USB,cavo della stampante | cable USB,cable de la impresora | câble USB,câble de l'imprimante | USB-Kabel,Druckerkabel | cabo USB,cabo da impressora
+Lightning cable,iphone cable,apple cable | cavo Lightning,cavo iphone | cable Lightning,cable del iphone | câble Lightning,câble iphone | Lightning-Kabel,iPhone-Kabel | cabo Lightning,cabo do iphone
+Ethernet cable,network cable,lan cable,patch cable,internet cable | cavo Ethernet,cavo di rete,cavo lan,cavo internet | cable Ethernet,cable de red | câble Ethernet,câble réseau | Netzwerkkabel,LAN-Kabel,Ethernetkabel | cabo de rede,cabo Ethernet
+power cord,power cable,mains lead | cavo di alimentazione,cavo della corrente | cable de alimentación,cable de corriente | cordon d'alimentation,câble d'alimentation | Netzkabel,Stromkabel | cabo de energia,cabo de força
+audio cable,aux cable,headphone cable | cavo audio,cavo aux | cable de audio,cable auxiliar | câble audio,câble jack | Audiokabel,Klinkenkabel | cabo de áudio,cabo auxiliar
+cable,wire,cord,lead | cavo,filo | cable | câble,fil | Kabel | cabo,fio
+phone charger,charger,mobile charger,wall charger | caricabatterie,caricatore,carica telefono | cargador,cargador del móvil,cargador del celular | chargeur,chargeur de téléphone | Ladegerät,Handyladegerät,Ladekabel | carregador,carregador de celular
+power adapter,ac adapter,power supply,power brick | alimentatore,trasformatore,adattatore di corrente | adaptador de corriente,fuente de alimentación,transformador | adaptateur secteur,alimentation,transformateur | Netzteil,Netzadapter | fonte de alimentação,adaptador de energia
+adapter,dongle,display adapter,hdmi adapter,usb c adapter,apple adapter | adattatore,adattatore apple,adattatore hdmi | adaptador,adaptador hdmi | adaptateur,adaptateur hdmi | Adapter,HDMI-Adapter | adaptador,adaptador hdmi
+travel adapter,plug adapter,socket adapter | adattatore da viaggio,adattatore per presa | adaptador de viaje,adaptador de enchufe | adaptateur de voyage,adaptateur de prise | Reiseadapter,Steckdosenadapter | adaptador de viagem,adaptador de tomada
+USB hub,usb splitter,docking station,dock | hub USB,docking station | hub USB,concentrador usb | hub USB,station d'accueil | USB-Hub,Dockingstation | hub USB,dock
+power bank,portable charger,battery pack | power bank,batteria portatile | batería externa,batería portátil,power bank | batterie externe,batterie portable | Powerbank,externer Akku | carregador portátil,power bank
+power strip,extension lead,surge protector,multi plug | ciabatta,multipresa,ciabatta elettrica | regleta,zapatilla eléctrica,multicontacto | multiprise,rallonge multiprise | Steckdosenleiste,Mehrfachsteckdose | régua de energia,filtro de linha,extensão
+extension cord,extension cable,~reach a far socket | prolunga | alargador,extensión eléctrica,alargue | rallonge,rallonge électrique | Verlängerungskabel,Kabeltrommel | extensão elétrica,extensão
+USB flash drive,usb stick,thumb drive,memory stick,pen drive | chiavetta USB,pennetta usb | memoria USB,pendrive,lápiz usb | clé USB | USB-Stick,Speicherstick | pen drive,pendrive
+memory card,sd card,micro sd | scheda di memoria,scheda sd | tarjeta de memoria,tarjeta sd | carte mémoire,carte sd | Speicherkarte,SD-Karte | cartão de memória,cartão sd
+external hard drive,hard disk,ssd,backup drive | hard disk esterno,disco esterno | disco duro externo | disque dur externe,disque dur | externe Festplatte,Festplatte | HD externo,disco rígido externo
+smartphone,phone,mobile phone,old phone,cell phone,iphone | smartphone,telefono,cellulare,vecchio telefono | móvil,celular,teléfono,smartphone | téléphone,smartphone,portable,vieux téléphone | Handy,Smartphone,Telefon,altes Handy | celular,smartphone,telefone,celular antigo
+tablet,ipad | tablet,ipad | tableta,tablet,ipad | tablette,ipad | Tablet,iPad | tablet,ipad
+laptop,notebook computer,macbook | portatile,computer portatile,laptop | portátil,laptop,computadora portátil | ordinateur portable,pc portable | Laptop,Notebook | notebook,laptop
+computer mouse,mouse | mouse,mouse del computer | ratón,mouse | souris,souris d'ordinateur | Maus,Computermaus | mouse
+keyboard,computer keyboard | tastiera | teclado | clavier | Tastatur | teclado
+computer monitor,monitor,screen,display | monitor,schermo | monitor,pantalla | écran,moniteur | Monitor,Bildschirm | monitor,tela
+webcam,web camera | webcam | cámara web,webcam | webcam | Webcam | webcam
+headphones,over ear headphones,headset | cuffie | auriculares de diadema,cascos,audífonos | casque,casque audio | Kopfhörer,Headset | fones de ouvido,headphone,headset
+earbuds,earphones,airpods,in ear headphones | auricolari,cuffiette,airpods | auriculares,airpods | écouteurs,airpods | Ohrhörer,In-Ears,AirPods | fones intra-auriculares,airpods,fone sem fio
+speaker,bluetooth speaker,loudspeaker | altoparlante,cassa,cassa bluetooth | altavoz,parlante,bocina,altavoz bluetooth | enceinte,haut-parleur,enceinte bluetooth | Lautsprecher,Bluetooth-Lautsprecher | caixa de som,alto-falante
+microphone,mic | microfono | micrófono | microphone,micro | Mikrofon | microfone
+Wi-Fi router,router,modem | router,modem,router wifi | router,módem | routeur,box internet,modem | Router,WLAN-Router,Modem | roteador,modem
+remote control,tv remote,clicker,zapper | telecomando,telecomando della tv | mando a distancia,control remoto,mando de la tele | télécommande,zapette | Fernbedienung | controle remoto,controle da tv
+air conditioner remote,ac remote,aircon remote | telecomando del condizionatore,telecomando del climatizzatore | mando del aire acondicionado,control del aire | télécommande de la climatisation,télécommande de la clim | Fernbedienung der Klimaanlage | controle do ar-condicionado
+game controller,gamepad,joystick,xbox controller,playstation controller | controller,joystick,joypad | mando de consola,control de videojuegos,joystick | manette,manette de jeu | Controller,Gamepad,Spielecontroller | controle de videogame,joystick
+game console,playstation,xbox,nintendo switch | console,console per videogiochi | consola,videoconsola | console de jeux | Spielkonsole,Konsole | console de videogame,videogame
+video game,game disc,game cartridge | videogioco,gioco per console | videojuego | jeu vidéo | Videospiel | jogo de videogame
+camera,digital camera,dslr | macchina fotografica,fotocamera | cámara de fotos,cámara | appareil photo | Kamera,Fotoapparat | câmera,máquina fotográfica
+camera lens,lens | obiettivo,obiettivo fotografico | objetivo,lente de cámara | objectif photo | Objektiv | lente de câmera,objetiva
+tripod | treppiede,cavalletto | trípode | trépied | Stativ | tripé
+printer | stampante | impresora | imprimante | Drucker | impressora
+ink cartridge,toner,printer ink | cartuccia della stampante,cartuccia,toner | cartucho de tinta,tóner | cartouche d'encre,toner | Druckerpatrone,Tintenpatrone,Toner | cartucho de tinta,toner
+calculator | calcolatrice | calculadora | calculatrice | Taschenrechner | calculadora
+radio | radio | radio | radio | Radio | rádio
+smartwatch,fitness tracker,apple watch | smartwatch,orologio smart | reloj inteligente,pulsera de actividad | montre connectée | Smartwatch,Fitnessarmband | relógio inteligente,smartwatch
+SIM card tool,sim ejector pin | spilla per sim,estrattore sim | extractor de sim | outil d'éjection sim | SIM-Nadel,SIM-Werkzeug | extrator de chip
+circuit board,electronic component,arduino,raspberry pi | scheda elettronica,componente elettronico,circuito | placa electrónica,circuito | carte électronique,composant électronique | Platine,Elektronikbauteil | placa eletrônica,componente eletrônico
+VR headset | visore VR | gafas de realidad virtual,visor vr | casque VR | VR-Brille | óculos VR
+drone | drone | dron,drone | drone | Drohne | drone
+[power]
+AA battery,battery,batteries,aa,aaa battery | pila,pile,batterie,pile stilo,pile ministilo | pila,pilas,batería | pile,piles | Batterie,Batterien | pilha,pilhas,bateria
+coin battery,button cell,cr2032,watch battery | pila a bottone,batteria a bottone | pila de botón | pile bouton | Knopfzelle | bateria de botão,bateria moeda
+battery charger | caricabatterie per pile,carica pile | cargador de pilas | chargeur de piles | Batterieladegerät,Akkuladegerät | carregador de pilhas
+light bulb,led bulb,lamp bulb,spare bulb | lampadina,lampadina led | bombilla,foco,bombillo | ampoule,ampoule led | Glühbirne,Glühlampe,LED-Lampe | lâmpada,lâmpada led
+flashlight,torch,pocket torch,~see in the dark | torcia,pila elettrica,torcia elettrica | linterna | lampe torche,lampe de poche | Taschenlampe | lanterna
+headlamp,head torch | torcia frontale,lampada frontale | linterna frontal | lampe frontale | Stirnlampe | lanterna de cabeça
+lamp,desk lamp,table lamp | lampada,lampada da tavolo | lámpara,lámpara de mesa | lampe,lampe de bureau | Lampe,Schreibtischlampe | luminária,abajur
+lantern,camping lantern | lanterna,lanterna da campeggio | farol,linterna de camping | lanterne | Laterne | lampião,lanterna de camping
+electrical plug,plug | spina elettrica,spina | enchufe,clavija | prise mâle,fiche électrique | Stecker,Netzstecker | plugue,tomada macho
+electrical outlet,wall socket,light switch | presa elettrica,interruttore | toma de corriente,interruptor | prise murale,interrupteur | Steckdose,Lichtschalter | tomada,interruptor
+fuse | fusibile | fusible | fusible | Sicherung | fusível
+timer plug,timer switch | presa con timer,timer | temporizador de enchufe,temporizador | programmateur,minuterie | Zeitschaltuhr | temporizador
+[tools]
+screwdriver,flathead screwdriver,phillips screwdriver,~tighten a screw,~turn a screw | cacciavite,giravite,cacciavite a croce,cacciavite a taglio,~avvitare una vite | destornillador,desarmador,~apretar un tornillo | tournevis,tournevis cruciforme,~visser | Schraubendreher,Schraubenzieher,Kreuzschlitz,~Schraube festziehen | chave de fenda,chave philips,~apertar um parafuso
+screwdriver bits,bit set,drill bit set | inserti per cacciavite,punte per avvitatore,set di inserti | puntas de destornillador,juego de puntas | embouts de vissage,coffret d'embouts | Schrauberbits,Bitsatz,Bits | bits de parafusadeira,jogo de bits
+hammer,claw hammer,mallet,~drive a nail | martello,mazzuolo,~piantare un chiodo | martillo,mazo,~clavar un clavo | marteau,maillet,~planter un clou | Hammer,~Nagel einschlagen | martelo,marreta,~pregar um prego
+pliers,combination pliers,needle nose pliers,locking pliers | pinza,pinze,pinza a becchi lunghi | alicates,pinzas,alicate de punta | pince,pinces,pince multiprise | Zange,Kombizange,Spitzzange | alicate,alicate de bico
+wire cutters,side cutters,cable cutter,~cut a wire | tronchese,tronchesi,tagliafili,~tagliare un cavo | cortaalambres,alicate de corte,~cortar un cable | pince coupante,~couper un fil | Seitenschneider,Drahtschneider,~Kabel durchschneiden | alicate de corte,~cortar um fio
+wire stripper | spelafili,spellafili | pelacables | pince à dénuder | Abisolierzange | desencapador de fios
+wrench,spanner,combination wrench,open end wrench,~loosen a bolt | chiave inglese,chiave fissa,chiave combinata,~svitare un bullone | llave,llave fija,llave combinada,~aflojar una tuerca | clé plate,clé mixte,clé,~desserrer un boulon | Schraubenschlüssel,Maulschlüssel,~Mutter lösen | chave de boca,chave combinada,~soltar um parafuso
+adjustable wrench,monkey wrench,crescent wrench | chiave regolabile,chiave a rullino,pappagallo | llave inglesa,llave ajustable | clé à molette,clé anglaise | Rollgabelschlüssel,Engländer | chave inglesa,chave ajustável
+Allen keys,hex keys,allen wrench,ikea key,~assemble furniture | chiavi a brugola,brugole,chiave a brugola,~montare un mobile | llaves Allen,llave hexagonal,~montar un mueble | clés Allen,clé six pans,~monter un meuble | Inbusschlüssel,Sechskantschlüssel,~Möbel aufbauen | chaves Allen,chave hexagonal,~montar um móvel
+socket set,ratchet,socket wrench | set di bussole,cricchetto,chiave a bussola | juego de vasos,carraca,llave de vaso | coffret à douilles,clé à cliquet | Steckschlüsselsatz,Knarre,Ratsche | jogo de soquetes,catraca
+tape measure,measuring tape,~measure length | metro,metro a nastro,flessometro,~misurare una lunghezza | cinta métrica,metro,flexómetro,~medir | mètre ruban,mètre,~mesurer | Maßband,Bandmaß,Zollstock,~messen | trena,fita métrica,~medir
+ruler | righello,riga | regla | règle | Lineal | régua
+spirit level,level,bubble level | livella,bolla | nivel,nivel de burbuja | niveau à bulle,niveau | Wasserwaage | nível de bolha,nível
+multimeter,tester,voltmeter,~measure voltage,~test electricity | multimetro,tester,voltmetro,~misurare la tensione,~misurare il voltaggio | multímetro,polímetro,voltímetro,~medir el voltaje | multimètre,voltmètre,~mesurer la tension | Multimeter,Spannungsmesser,Voltmeter,~Spannung messen | multímetro,voltímetro,~medir a tensão,~medir a voltagem
+cordless drill,power drill,electric drill,drill,impact driver,~make a hole in the wall | trapano,avvitatore,trapano avvitatore,~fare un buco nel muro | taladro,taladradora,atornillador eléctrico,~hacer un agujero | perceuse,visseuse,~percer un trou | Bohrmaschine,Akkuschrauber,Schlagbohrer,~Loch bohren | furadeira,parafusadeira,~fazer um furo
+drill bits,drill bit | punte da trapano,punta del trapano | brocas,broca | mèches,forets,foret | Bohrer,Bohrerset | brocas,broca
+saw,hand saw,hacksaw,~cut wood | sega,seghetto,seghetto da ferro,~tagliare il legno | sierra,serrucho,~cortar madera | scie,scie à métaux,~scier du bois | Säge,Handsäge,Metallsäge,~Holz sägen | serra,serrote,~serrar madeira
+power saw,jigsaw,circular saw,reciprocating saw | sega elettrica,seghetto alternativo,sega circolare | sierra eléctrica,sierra de calar,sierra circular | scie électrique,scie sauteuse,scie circulaire | Stichsäge,Kreissäge,Säbelsäge | serra elétrica,serra tico-tico,serra circular
+utility knife,box cutter,craft knife,cutter,~open a package | taglierino,cutter,~aprire un pacco | cúter,cutter,~abrir un paquete | cutter,~ouvrir un colis | Cuttermesser,Teppichmesser,~Paket öffnen | estilete,~abrir um pacote
+pocket knife,swiss army knife,penknife | coltellino,coltellino svizzero,temperino | navaja,navaja suiza | couteau suisse,canif | Taschenmesser,Schweizer Messer | canivete,canivete suíço
+multitool,leatherman | multiutensile,pinza multiuso | multiherramienta | pince multifonction,outil multifonction | Multitool,Multifunktionswerkzeug | multiferramenta
+metal file,file,rasp | lima,raspa | lima,escofina | lime,râpe | Feile,Raspel | lima,grosa
+chisel | scalpello | cincel,formón | ciseau à bois,burin | Meißel,Stechbeitel | formão,cinzel
+clamp,c-clamp | morsetto,strettoio | sargento,abrazadera | serre-joint | Schraubzwinge,Zwinge | grampo,sargento
+vise,bench vise | morsa | tornillo de banco | étau | Schraubstock | morsa,torno de bancada
+crowbar,pry bar | piede di porco,leverino | palanca,pata de cabra | pied-de-biche | Brecheisen,Stemmeisen | pé de cabra
+staple gun | sparapunti,graffatrice | grapadora de tapicero,pistola de grapas | agrafeuse murale | Handtacker,Tacker | grampeador de tapeceiro
+glue gun,hot glue gun | pistola per colla a caldo,colla a caldo | pistola de silicona,pistola de pegamento | pistolet à colle | Heißklebepistole | pistola de cola quente
+soldering iron | saldatore | soldador,cautín | fer à souder | Lötkolben | ferro de solda
+caulking gun,sealant,silicone tube | pistola per silicone,silicone | pistola de silicona para sellar,sellador | pistolet à silicone,mastic silicone | Kartuschenpistole,Silikon | pistola de silicone,silicone vedante
+nails,nail,box of nails | chiodi,chiodo | clavos,clavo | clous,clou | Nägel,Nagel | pregos,prego
+screws,screw,bolts | viti,vite,bulloni | tornillos,tornillo,pernos | vis,boulons | Schrauben,Schraube,Bolzen | parafusos,parafuso
+nuts and washers,washers | dadi e rondelle,dado,rondelle | tuercas y arandelas,tuerca,arandela | écrous et rondelles,écrou,rondelle | Muttern und Unterlegscheiben,Mutter,Unterlegscheiben | porcas e arruelas,porca,arruela
+wall plugs,anchors,rawl plugs | tasselli,fischer,tassello | tacos,taquetes,anclajes | chevilles,cheville | Dübel | buchas,bucha
+picture hooks,wall hooks,adhesive hooks | ganci,gancini per quadri,ganci adesivi | ganchos,colgadores,ganchos adhesivos | crochets,crochets pour tableaux | Haken,Bilderhaken,Klebehaken | ganchos,ganchos adesivos
+hinge | cerniera,cardine | bisagra | charnière | Scharnier | dobradiça
+padlock,lock | lucchetto | candado | cadenas | Vorhängeschloss,Schloss | cadeado
+zip ties,cable ties | fascette,fascette da elettricista | bridas,cinchos,precintos | colliers de serrage,serre-câbles | Kabelbinder | abraçadeiras de nylon,enforca-gato
+duct tape,gaffer tape,~repair something | nastro americano,nastro telato,~riparare | cinta americana,cinta adhesiva fuerte,~reparar | ruban adhésif toilé,chatterton gris,~réparer | Panzertape,Gewebeband,~reparieren | fita silver tape,fita adesiva forte,~consertar
+electrical tape,insulating tape | nastro isolante | cinta aislante | ruban isolant,chatterton | Isolierband | fita isolante
+masking tape,painter's tape | nastro di carta,nastro da imbianchino | cinta de carrocero,cinta de pintor | ruban de masquage | Kreppband,Malerkrepp | fita crepe
+sandpaper | carta vetrata | papel de lija,lija | papier de verre | Schleifpapier,Schmirgelpapier | lixa
+paint brush,~paint a wall | pennello,~imbiancare | brocha,pincel,~pintar | pinceau,~peindre | Pinsel,~streichen | pincel,trincha,~pintar
+paint roller | rullo per pittura | rodillo de pintura | rouleau à peinture | Farbroller,Malerrolle | rolo de pintura
+paint can,paint bucket,wall paint | barattolo di vernice,vernice,pittura | bote de pintura,lata de pintura | pot de peinture,peinture | Farbeimer,Farbdose,Wandfarbe | lata de tinta,tinta de parede
+spray can,wd-40,aerosol,lubricant | bomboletta spray,wd-40,lubrificante | aerosol,lubricante,wd-40 | bombe aérosol,dégrippant,wd-40 | Sprühdose,WD-40,Schmierspray | lata de spray,lubrificante,wd-40
+toolbox,tool box,tool case,tools | cassetta degli attrezzi,attrezzi,utensili | caja de herramientas,herramientas | boîte à outils,outils | Werkzeugkasten,Werkzeugkoffer,Werkzeug | caixa de ferramentas,ferramentas
+small parts organizer,screw organizer | organizer per minuteria,cassettiera per viti | organizador de tornillos | casier à vis,organiseur de petites pièces | Sortimentskasten,Kleinteilemagazin | organizador de parafusos
+ladder,step ladder | scala,scaletta | escalera | échelle,escabeau | Leiter,Trittleiter | escada,escadinha
+rope | corda | cuerda,soga | corde | Seil | corda
+string,twine | spago,cordino | cordel,hilo bramante | ficelle | Schnur,Bindfaden | barbante,cordão
+chain | catena | cadena | chaîne | Kette | corrente
+bungee cord,ratchet strap | corda elastica,cinghia,elastico portapacchi | pulpo elástico,correa de amarre | tendeur,sangle | Spanngurt,Gummispanner | extensor elástico,cinta de amarração
+work gloves,protective gloves | guanti da lavoro | guantes de trabajo | gants de travail | Arbeitshandschuhe | luvas de trabalho
+safety goggles,safety glasses | occhiali protettivi,occhiali di sicurezza | gafas de seguridad | lunettes de protection | Schutzbrille | óculos de proteção
+ear muffs,ear defenders,ear protection | cuffie antirumore | orejeras,protectores auditivos | casque antibruit | Gehörschutz,Ohrenschützer,Ohrschützer | protetor auricular,abafador
+drill press | trapano a colonna | taladro de columna | perceuse à colonne | Ständerbohrmaschine | furadeira de bancada
+hand plane | pialla | cepillo de carpintero | rabot | Hobel | plaina
+air compressor,pump | compressore | compresor | compresseur | Kompressor | compressor
+stud finder,laser level | rilevatore di metalli da parete,livella laser | detector de vigas,nivel láser | détecteur de matériaux,niveau laser | Ortungsgerät,Kreuzlinienlaser | detector de vigas,nível a laser
+[office]
+scissors,~cut paper | forbici,~tagliare la carta | tijeras,~cortar papel | ciseaux,~couper du papier | Schere,~Papier schneiden | tesoura,~cortar papel
+pen,ballpoint pen,biro,~write | penna,biro,~scrivere | bolígrafo,lapicero,pluma,~escribir | stylo,stylo à bille,~écrire | Kugelschreiber,Stift,~schreiben | caneta,~escrever
+pencil | matita | lápiz | crayon à papier,crayon | Bleistift | lápis
+marker,felt tip pen,sharpie | pennarello,indelebile | rotulador,marcador,plumón | feutre,marqueur | Filzstift,Marker,Edding | canetinha,marcador permanente
+highlighter | evidenziatore | subrayador,resaltador | surligneur | Textmarker | marca-texto
+colored pencils,crayons | matite colorate,pastelli | lápices de colores,crayones | crayons de couleur | Buntstifte,Wachsmalstifte | lápis de cor,giz de cera
+eraser,rubber | gomma da cancellare,gomma | goma de borrar,borrador | gomme | Radiergummi | borracha
+pencil sharpener | temperamatite,temperino | sacapuntas | taille-crayon | Anspitzer | apontador
+stapler | cucitrice,spillatrice | grapadora,engrapadora | agrafeuse | Tacker,Hefter,Heftgerät | grampeador
+staples | punti metallici,graffette per cucitrice | grapas | agrafes | Heftklammern | grampos
+paper clips | graffette,clip | clips,sujetapapeles | trombones | Büroklammern | clipes de papel
+binder clips | mollette per documenti | pinzas para papel | pinces double clip | Foldback-Klammern | prendedores de papel
+rubber bands,elastic bands | elastici | gomas elásticas,ligas | élastiques | Gummibänder | elásticos
+push pins,thumb tacks | puntine,puntine da disegno | chinchetas,tachuelas | punaises | Reißzwecken,Pinnnadeln | tachinhas,percevejos
+clear tape,sticky tape,scotch tape,sellotape | nastro adesivo,scotch | cinta adhesiva,celo,cinta scotch | ruban adhésif,scotch | Klebeband,Tesafilm | fita adesiva,durex
+tape dispenser | dispenser di nastro adesivo,chiocciola dello scotch | dispensador de cinta | dévidoir de ruban adhésif | Klebebandabroller | suporte de fita adesiva
+glue,super glue,glue stick,~stick something back together | colla,colla stick,attak,~incollare | pegamento,cola,barra de pegamento,~pegar | colle,colle forte,bâton de colle,~coller | Kleber,Sekundenkleber,Klebestift,~kleben | cola,cola bastão,super bonder,~colar
+sticky notes,post-it | foglietti adesivi,post-it | notas adhesivas,post-it | notes autocollantes,post-it | Haftnotizen,Post-its | notas adesivas,post-it
+notebook,notepad,legal pad | quaderno,taccuino,blocco note | cuaderno,libreta | carnet,cahier,bloc-notes | Notizbuch,Notizblock,Heft | caderno,bloco de notas
+envelope | busta,buste | sobre,sobres | enveloppe | Briefumschlag,Umschlag | envelope
+stamps,postage stamps | francobolli | sellos,estampillas | timbres | Briefmarken | selos
+hole punch | perforatrice | perforadora | perforatrice | Locher | furador de papel
+folder,binder,file folder | cartella,cartellina,raccoglitore | carpeta,archivador | dossier,classeur | Ordner,Mappe | pasta,fichário
+documents,papers,paperwork,contract,certificate | documenti,carte,contratto,certificato | documentos,papeles,contrato | documents,papiers,contrat | Dokumente,Unterlagen,Papiere,Vertrag | documentos,papéis,contrato
+magnet,fridge magnet | calamita,calamite,magnete | imán,imanes | aimant,aimants | Magnet,Kühlschrankmagnet | ímã,ímãs
+business cards | biglietti da visita | tarjetas de visita | cartes de visite | Visitenkarten | cartões de visita
+magnifying glass | lente d'ingrandimento | lupa | loupe | Lupe | lupa
+[personal]
+passport,~travel abroad | passaporto,~andare all'estero | pasaporte,~viajar al extranjero | passeport,~voyager à l'étranger | Reisepass,Pass,~ins Ausland reisen | passaporte,~viajar para o exterior
+ID card,driver's license,credit card,card | carta d'identità,patente,carta di credito,tessera | documento de identidad,carnet de conducir,licencia,tarjeta | carte d'identité,permis de conduire,carte bancaire | Personalausweis,Führerschein,Kreditkarte | carteira de identidade,carteira de motorista,cartão
+keys,key,house keys,car keys,spare key | chiavi,chiave,chiavi di casa,chiavi della macchina,chiavi di scorta | llaves de casa,llaves del coche,llaves,llave de repuesto | clés de maison,clés de voiture,trousseau de clés,double des clés | Schlüssel,Hausschlüssel,Autoschlüssel,Ersatzschlüssel | chaves,chaves de casa,chaves do carro,chave reserva
+keychain,key ring | portachiavi | llavero | porte-clés | Schlüsselanhänger,Schlüsselbund | chaveiro
+wallet,purse | portafoglio,portamonete | cartera,billetera,monedero | portefeuille,porte-monnaie | Geldbörse,Portemonnaie,Brieftasche | carteira,porta-moedas
+coins,change,money | monete,spiccioli,soldi | monedas,dinero | pièces de monnaie,monnaie,argent | Münzen,Kleingeld,Geld | moedas,trocado,dinheiro
+sunglasses | occhiali da sole | gafas de sol,lentes de sol | lunettes de soleil | Sonnenbrille | óculos de sol
+eyeglasses,glasses,reading glasses | occhiali,occhiali da vista,occhiali da lettura | gafas,anteojos,lentes,gafas de leer | lunettes,lunettes de lecture | Brille,Lesebrille | óculos,óculos de leitura
+glasses case | custodia degli occhiali | funda de gafas,estuche de lentes | étui à lunettes | Brillenetui | estojo de óculos
+watch,wristwatch | orologio,orologio da polso | reloj,reloj de pulsera | montre | Armbanduhr,Uhr | relógio,relógio de pulso
+ring,jewelry,bracelet | anello,gioielli,bracciale | anillo,joyas,pulsera | bague,bijoux,bracelet | Ring,Schmuck,Armband | anel,joias,pulseira
+necklace | collana | collar | collier | Halskette,Kette | colar
+earrings | orecchini | pendientes,aretes | boucles d'oreilles | Ohrringe | brincos
+umbrella | ombrello | paraguas | parapluie | Regenschirm,Schirm | guarda-chuva
+lighter | accendino | mechero,encendedor | briquet | Feuerzeug | isqueiro
+matches,matchbox,~light a fire,~light a candle | fiammiferi,cerini,~accendere una candela | cerillas,fósforos,~encender una vela | allumettes,~allumer une bougie | Streichhölzer,~Kerze anzünden | fósforos,~acender uma vela
+candle | candela,candele | vela,velas | bougie,bougies | Kerze,Kerzen | vela,velas
+medicine,pills,tablets,painkiller,~headache | medicine,medicinali,pastiglie,pillole,~mal di testa | medicinas,medicamentos,pastillas,~dolor de cabeza | médicaments,comprimés,~mal de tête | Medikamente,Tabletten,~Kopfschmerzen | remédios,medicamentos,comprimidos,~dor de cabeça
+adhesive bandages,band-aids,plasters | cerotti | tiritas,curitas | pansements,sparadraps | Pflaster | curativos,band-aid
+first aid kit | cassetta del pronto soccorso,kit di pronto soccorso | botiquín | trousse de secours | Verbandskasten,Erste-Hilfe-Set | kit de primeiros socorros
+thermometer,~measure fever | termometro,~misurare la febbre | termómetro,~medir la fiebre | thermomètre,~prendre la température | Thermometer,Fieberthermometer,~Fieber messen | termômetro,~medir a febre
+face mask,masks | mascherina,mascherine | mascarilla,cubrebocas | masque | Maske,Mundschutz | máscara
+hand sanitizer | gel igienizzante,gel mani | gel desinfectante,gel antibacterial | gel hydroalcoolique | Handdesinfektionsmittel | álcool em gel
+[bathroom]
+hair dryer,blow dryer,~dry hair | asciugacapelli,phon,fon,~asciugare i capelli | secador de pelo,secadora de cabello,~secar el pelo | sèche-cheveux,~sécher les cheveux | Föhn,Haartrockner,~Haare trocknen | secador de cabelo,~secar o cabelo
+hair straightener,curling iron | piastra per capelli,arricciacapelli | plancha de pelo,rizador | lisseur,fer à lisser,fer à boucler | Glätteisen,Lockenstab | chapinha,prancha de cabelo,modelador
+hairbrush,comb | spazzola,pettine | cepillo de pelo,peine | brosse à cheveux,peigne | Haarbürste,Kamm | escova de cabelo,pente
+hair ties,hair clips,scrunchie | elastici per capelli,mollette per capelli | gomas del pelo,ligas para el cabello,pinzas para el pelo | élastiques à cheveux,barrettes | Haargummis,Haarklammern | elásticos de cabelo,presilhas
+toothbrush | spazzolino,spazzolino da denti | cepillo de dientes | brosse à dents | Zahnbürste | escova de dentes
+toothpaste | dentifricio | pasta de dientes,dentífrico | dentifrice | Zahnpasta | pasta de dente,creme dental
+dental floss | filo interdentale | hilo dental | fil dentaire | Zahnseide | fio dental
+electric razor,shaver,trimmer | rasoio elettrico,regolabarba | máquina de afeitar,afeitadora,cortapelos | rasoir électrique,tondeuse | Rasierer,Elektrorasierer,Bartschneider | barbeador elétrico,aparador
+razor,safety razor | rasoio,lametta | maquinilla de afeitar,cuchilla,rastrillo | rasoir | Rasierhobel,Nassrasierer,Rasierklinge | lâmina de barbear,aparelho de barbear
+nail clippers,~cut nails | tagliaunghie,~tagliare le unghie | cortaúñas,~cortar las uñas | coupe-ongles,~couper les ongles | Nagelknipser,Nagelschere,~Nägel schneiden | cortador de unhas,~cortar as unhas
+tweezers | pinzette,pinzetta | pinzas de depilar,pinzas de cejas | pince à épiler | Pinzette | pinça
+nail polish | smalto,smalto per unghie | esmalte de uñas | vernis à ongles | Nagellack | esmalte
+makeup,lipstick,cosmetics | trucchi,rossetto,cosmetici | maquillaje,pintalabios,labial | maquillage,rouge à lèvres | Schminke,Lippenstift,Make-up | maquiagem,batom
+makeup brush | pennello da trucco | brocha de maquillaje | pinceau de maquillage | Schminkpinsel | pincel de maquiagem
+perfume | profumo | perfume,colonia | parfum | Parfüm | perfume
+cream,lotion,hand cream,moisturizer | crema,crema mani,crema idratante | crema,crema de manos,loción | crème,crème pour les mains,lotion | Creme,Handcreme,Lotion | creme,creme para as mãos,hidratante
+sunscreen | crema solare,protezione solare | protector solar,crema solar | crème solaire | Sonnencreme | protetor solar
+shampoo,conditioner | shampoo,balsamo | champú,acondicionador | shampoing,après-shampoing | Shampoo,Spülung | xampu,shampoo,condicionador
+soap | sapone,saponetta | jabón | savon | Seife | sabonete
+cotton swabs,q-tips | cotton fioc,bastoncini di cotone | bastoncillos,hisopos | cotons-tiges | Wattestäbchen | cotonetes
+towel | asciugamano,asciugamani | toalla,toallas | serviette,serviette de bain | Handtuch,Handtücher | toalha,toalhas
+toilet paper | carta igienica | papel higiénico | papier toilette | Toilettenpapier | papel higiênico
+bathroom scale,scale | bilancia pesapersone,bilancia | báscula | pèse-personne,balance | Waage,Personenwaage | balança
+toiletry bag | beauty case,trousse | neceser | trousse de toilette | Kulturbeutel,Waschbeutel | nécessaire
+[kitchen]
+bottle opener,~open a bottle,~open a beer | apribottiglie,cavatappi a leva,~aprire una bottiglia,~aprire una birra | abrebotellas,destapador,abridor,~abrir una botella | décapsuleur,ouvre-bouteille,~ouvrir une bouteille | Flaschenöffner,~Flasche öffnen,~Bier öffnen | abridor de garrafa,~abrir uma garrafa,~abrir uma cerveja
+corkscrew,wine opener,~open wine | cavatappi,~aprire il vino | sacacorchos,descorchador,~abrir el vino | tire-bouchon,~ouvrir le vin | Korkenzieher,~Wein öffnen | saca-rolhas,~abrir o vinho
+can opener,tin opener,~open a can | apriscatole,~aprire una scatoletta | abrelatas,~abrir una lata | ouvre-boîte,~ouvrir une conserve | Dosenöffner,~Dose öffnen | abridor de latas,~abrir uma lata
+kitchen knife,knife,chef's knife,bread knife,~cut bread | coltello,coltello da cucina,coltello del pane,~tagliare il pane | cuchillo,cuchillo de cocina,cuchillo de pan,~cortar el pan | couteau,couteau de cuisine,couteau à pain,~couper le pain | Messer,Küchenmesser,Brotmesser,~Brot schneiden | faca,faca de cozinha,faca de pão,~cortar o pão
+fork | forchetta,forchette | tenedor,tenedores | fourchette,fourchettes | Gabel,Gabeln | garfo,garfos
+spoon,teaspoon | cucchiaio,cucchiaino,cucchiai | cuchara,cucharita,cucharas | cuillère,petite cuillère,cuillères | Löffel,Teelöffel | colher,colheres,colher de chá
+cutlery,silverware | posate | cubiertos | couverts | Besteck | talheres
+chopsticks | bacchette,bacchette cinesi | palillos,palillos chinos | baguettes chinoises,baguettes | Essstäbchen | hashi,pauzinhos
+wooden spoon | cucchiaio di legno,mestolo di legno | cuchara de madera | cuillère en bois | Kochlöffel,Holzlöffel | colher de pau
+spatula,turner | spatola,paletta | espátula,pala de cocina | spatule | Pfannenwender,Teigschaber | espátula
+whisk | frusta,frusta da cucina | batidor,varillas | fouet | Schneebesen | batedor de ovos,fouet
+ladle | mestolo | cucharón,cazo de servir | louche | Schöpfkelle,Suppenkelle | concha
+tongs,kitchen tongs | pinze da cucina | pinzas de cocina | pince de cuisine | Küchenzange,Grillzange | pegador,pinça de cozinha
+vegetable peeler,peeler | pelapatate,pelaverdure | pelador,pelapapas | économe,éplucheur | Sparschäler,Gemüseschäler | descascador
+grater,cheese grater | grattugia | rallador | râpe à fromage | Reibe,Käsereibe | ralador
+garlic press | spremiaglio,schiaccia aglio | prensa ajos | presse-ail | Knoblauchpresse | espremedor de alho
+rolling pin | mattarello | rodillo de cocina | rouleau à pâtisserie | Nudelholz,Teigrolle | rolo de massa
+pizza cutter | rotella per pizza,tagliapizza | cortador de pizza | roulette à pizza | Pizzaschneider | cortador de pizza
+measuring cup,measuring spoons,measuring jug | misurino,cucchiai dosatori,caraffa graduata | taza medidora,cucharas medidoras | verre doseur,cuillères doseuses | Messbecher,Messlöffel | copo medidor,colheres medidoras
+kitchen scale | bilancia da cucina | báscula de cocina | balance de cuisine | Küchenwaage | balança de cozinha
+frying pan,pan,skillet | padella | sartén | poêle | Pfanne,Bratpfanne | frigideira
+pot,saucepan | pentola,casseruola,pentolino | olla,cacerola | casserole,marmite | Topf,Kochtopf | panela,caçarola
+baking tray,baking tin,cake mold | teglia,stampo per dolci | bandeja de horno,molde | plaque de cuisson,moule à gâteau | Backblech,Backform,Kuchenform | assadeira,forma de bolo
+cookie cutter | formine per biscotti,tagliabiscotti | cortadores de galletas | emporte-pièce | Ausstechformen,Plätzchenausstecher | cortador de biscoito
+cutting board,chopping board | tagliere | tabla de cortar | planche à découper | Schneidebrett | tábua de corte
+colander,strainer,sieve | scolapasta,colino,setaccio | colador,escurridor | passoire,tamis | Sieb,Nudelsieb | escorredor,peneira
+mixing bowl,bowl | ciotola,insalatiera | bol,tazón,ensaladera | bol,saladier | Schüssel,Schale | tigela,saladeira
+plate,plates,dish | piatto,piatti | plato,platos | assiette,assiettes | Teller | prato,pratos
+mug,cup,coffee mug,tea cup | tazza,tazzina,mug | taza | tasse,mug | Tasse,Becher,Kaffeetasse | xícara,caneca
+drinking glass,wine glass,glass | bicchiere,calice | vaso,copa | verre,verre à vin | Glas,Weinglas,Trinkglas | copo,taça
+water bottle,thermos,flask | borraccia,thermos | botella de agua,termo,cantimplora | gourde,thermos,bouteille d'eau | Trinkflasche,Thermosflasche | garrafa de água,garrafa térmica
+bottle,glass bottle | bottiglia,bottiglie | botella | bouteille | Flasche | garrafa
+jar,glass jar | barattolo,vasetto | tarro,frasco | bocal,pot en verre | Glas mit Deckel,Einmachglas | pote de vidro,pote
+food container,tupperware,lunch box | contenitore per alimenti,tupperware,porta pranzo | fiambrera,táper,recipiente de comida | boîte de conservation,tupperware,boîte à lunch | Frischhaltedose,Tupperdose,Brotdose | pote de comida,tupperware,marmita
+kettle | bollitore | hervidor,tetera eléctrica | bouilloire | Wasserkocher | chaleira
+coffee maker,french press,moka pot | macchina del caffè,moka,caffettiera | cafetera,prensa francesa | cafetière,machine à café | Kaffeemaschine,French Press | cafeteira,prensa francesa
+teapot | teiera | tetera | théière | Teekanne | bule
+toaster | tostapane | tostadora | grille-pain | Toaster | torradeira
+blender,mixer,hand blender | frullatore,mixer,frullatore a immersione | batidora,licuadora | mixeur,blender,robot | Mixer,Stabmixer | liquidificador,batedeira,mixer
+oven mitt,oven glove,pot holder,~take something hot out of the oven | guanto da forno,presina,presine | guante de horno,manopla,agarrador | gant de cuisine,manique | Ofenhandschuh,Topflappen | luva de forno,pegador de panela
+apron | grembiule | delantal | tablier | Schürze | avental
+dish towel,tea towel | strofinaccio,canovaccio | paño de cocina,trapo | torchon | Geschirrtuch | pano de prato
+aluminum foil,plastic wrap,baking paper | carta stagnola,pellicola,carta da forno | papel de aluminio,film transparente,papel de horno | papier aluminium,film alimentaire,papier cuisson | Alufolie,Frischhaltefolie,Backpapier | papel alumínio,plástico filme,papel manteiga
+plastic bags,zip bags,freezer bags | sacchetti,buste per alimenti,sacchetti da freezer | bolsas de plástico,bolsas con cierre | sachets plastique,sacs congélation | Plastiktüten,Gefrierbeutel | sacos plásticos,saco zip
+napkins,paper towels | tovaglioli,carta da cucina | servilletas,papel de cocina | serviettes en papier,essuie-tout | Servietten,Küchenrolle | guardanapos,papel toalha
+paper cup | bicchiere di carta | vaso de papel | gobelet en carton | Pappbecher | copo de papel
+spices,spice jar | spezie | especias | épices | Gewürze | temperos,especiarias
+canned food,tin can | scatolette,cibo in scatola | latas de conserva | boîtes de conserve | Konserven,Konservendose | enlatados
+drinking straws | cannucce | pajitas,popotes | pailles | Strohhalme | canudos
+kitchen timer | timer da cucina | temporizador de cocina | minuteur de cuisine | Küchenwecker | timer de cozinha
+tablecloth | tovaglia | mantel | nappe | Tischdecke | toalha de mesa
+[clothes]
+T-shirt,shirt,top | maglietta,t-shirt,camicia | camiseta,playera,camisa | t-shirt,chemise | T-Shirt,Hemd | camiseta,camisa
+sweater,jumper,hoodie,pullover | maglione,felpa | jersey,suéter,sudadera | pull,sweat | Pullover,Kapuzenpullover | suéter,moletom,blusa de frio
+jacket,coat | giacca,cappotto,giubbotto | chaqueta,abrigo,cazadora | veste,manteau,blouson | Jacke,Mantel | jaqueta,casaco
+trousers,pants,jeans | pantaloni,jeans | pantalones,vaqueros,jeans | pantalon,jean | Hose,Jeans | calça,jeans
+dress,skirt | vestito,gonna | vestido,falda | robe,jupe | Kleid,Rock | vestido,saia
+socks | calzini,calze | calcetines | chaussettes | Socken | meias
+underwear | biancheria intima,mutande | ropa interior | sous-vêtements | Unterwäsche | roupa íntima
+swimsuit,bathing suit | costume da bagno,costume | bañador,traje de baño | maillot de bain | Badeanzug,Badehose | maiô,biquíni,roupa de banho
+scarf | sciarpa | bufanda | écharpe,foulard | Schal | cachecol
+gloves,winter gloves | guanti,guanti invernali | guantes | gants | Handschuhe | luvas
+hat,beanie,sun hat | cappello,berretto | sombrero,gorro | chapeau,bonnet | Hut,Mütze | chapéu,gorro
+baseball cap,cap | cappellino,cappellino con visiera | gorra | casquette | Kappe,Basecap | boné
+belt | cintura | cinturón,cinto | ceinture | Gürtel | cinto
+tie,bow tie | cravatta,papillon | corbata,pajarita | cravate,nœud papillon | Krawatte,Fliege | gravata
+sneakers,trainers,running shoes | scarpe da ginnastica,sneakers | zapatillas,tenis | baskets | Turnschuhe,Sneaker | tênis
+shoes,dress shoes | scarpe,scarpe eleganti | zapatos | chaussures | Schuhe | sapatos
+boots | stivali,scarponi | botas | bottes | Stiefel | botas
+sandals,flip flops,slippers | sandali,infradito,ciabatte | sandalias,chanclas,zapatillas de casa | sandales,tongs,chaussons | Sandalen,Flip-Flops,Hausschuhe | sandálias,chinelos
+handbag,purse bag,tote bag | borsa,borsetta | bolso,cartera de mano | sac à main,sac | Handtasche,Tasche | bolsa
+backpack,rucksack,school bag | zaino | mochila | sac à dos | Rucksack | mochila
+suitcase,luggage,travel bag | valigia,trolley,borsa da viaggio | maleta,valija | valise,bagage | Koffer,Reisetasche | mala,mala de viagem
+clothes hanger,coat hanger | gruccia,stampella,appendino | percha,gancho de ropa | cintre | Kleiderbügel | cabide
+shoe polish,shoe brush | lucido da scarpe | betún,cepillo de zapatos | cirage | Schuhcreme,Schuhbürste | graxa de sapato
+neck pillow,travel pillow | cuscino da viaggio | almohada de viaje | coussin de voyage | Nackenkissen,Reisekissen | travesseiro de viagem
+[home]
+blanket,throw | coperta,plaid | manta,cobija | couverture,plaid | Decke,Wolldecke | cobertor,manta
+pillow,cushion | cuscino | almohada,cojín | oreiller,coussin | Kissen | travesseiro,almofada
+bed sheets,bedding,duvet cover | lenzuola,biancheria da letto,copripiumino | sábanas,ropa de cama,funda nórdica | draps,linge de lit,housse de couette | Bettwäsche,Bettlaken | lençóis,roupa de cama
+curtain | tenda,tende | cortina | rideau | Vorhang,Gardine | cortina
+clothes iron,iron,~iron a shirt | ferro da stiro,~stirare una camicia | plancha,plancha de ropa,~planchar | fer à repasser,~repasser | Bügeleisen,~bügeln | ferro de passar,~passar roupa
+ironing board | asse da stiro | tabla de planchar | planche à repasser | Bügelbrett | tábua de passar
+clothespins,clothes pegs | mollette,mollette da bucato | pinzas de la ropa | pinces à linge | Wäscheklammern | pregadores de roupa
+sewing kit,needles,~sew a button | kit da cucito,aghi,~attaccare un bottone | costurero,agujas,~coser un botón | kit de couture,aiguilles,~recoudre un bouton | Nähset,Nadeln,~Knopf annähen | kit de costura,agulhas,~pregar um botão
+sewing thread,thread | filo da cucito,filo,rocchetto | hilo de coser,hilo | fil à coudre,bobine de fil | Nähgarn,Garn | linha de costura
+buttons | bottoni | botones | boutons | Knöpfe | botões
+safety pins | spille da balia | imperdibles,seguros | épingles à nourrice | Sicherheitsnadeln | alfinetes de segurança
+fabric,cloth | stoffa,tessuto | tela | tissu | Stoff | tecido
+yarn,knitting needles,wool | lana,ferri da maglia,gomitolo | lana,agujas de tejer | laine,aiguilles à tricoter,pelote | Wolle,Stricknadeln | lã,agulhas de tricô
+sewing machine | macchina da cucire | máquina de coser | machine à coudre | Nähmaschine | máquina de costura
+vacuum cleaner,hoover | aspirapolvere | aspiradora | aspirateur | Staubsauger | aspirador de pó
+broom,dustpan,mop | scopa,paletta,mocio | escoba,recogedor,fregona,trapeador | balai,pelle,serpillière | Besen,Kehrblech,Wischmopp | vassoura,pá de lixo,rodo
+bucket | secchio | cubo,balde | seau | Eimer | balde
+spray bottle,cleaning spray | flacone spray,spruzzino,detergente spray | botella con pulverizador,limpiador en spray | vaporisateur,spray nettoyant | Sprühflasche,Reinigungsspray | borrifador,spray de limpeza
+cleaning products,detergent,bleach | detersivo,prodotti per la pulizia,candeggina | productos de limpieza,detergente,lejía | produits ménagers,lessive,javel | Putzmittel,Waschmittel,Reiniger | produtos de limpeza,detergente,água sanitária
+sponge | spugna | esponja,estropajo | éponge | Schwamm | esponja
+rubber gloves | guanti di gomma | guantes de goma | gants en caoutchouc | Gummihandschuhe | luvas de borracha
+trash bags,garbage bags | sacchi della spazzatura,sacchetti dell'immondizia | bolsas de basura | sacs-poubelle | Müllbeutel | sacos de lixo
+picture frame,photo frame | cornice,portafoto | marco de fotos,marco | cadre photo,cadre | Bilderrahmen | porta-retratos,moldura
+photo album,photos | album di foto,foto,fotografie | álbum de fotos,fotos | album photo,photos | Fotoalbum,Fotos | álbum de fotos,fotos
+book,books | libro,libri | libro,libros | livre,livres | Buch,Bücher | livro,livros
+magazine,comic book | rivista,fumetto | revista,cómic | magazine,bande dessinée | Zeitschrift,Comic | revista,gibi
+clock,alarm clock | orologio da parete,sveglia | reloj de pared,despertador | horloge,réveil | Wanduhr,Wecker | relógio de parede,despertador
+vase | vaso,vaso per fiori | florero,jarrón | vase | Vase | vaso de flores,vaso
+basket,storage basket | cesto,cestino | cesta,canasta | panier,corbeille | Korb | cesto,cesta
+storage box,plastic bin,storage bin | scatola,contenitore,scatola di plastica | caja de almacenaje,caja de plástico,contenedor | boîte de rangement,bac plastique | Aufbewahrungsbox,Kiste,Plastikbox | caixa organizadora,caixa de plástico
+cardboard box,carton | scatola di cartone,scatolone | caja de cartón | carton,boîte en carton | Karton,Pappkarton | caixa de papelão
+bubble wrap,packing tape,packing material | pluriball,nastro da pacchi,materiale da imballaggio | plástico de burbujas,cinta de embalar | papier bulle,ruban d'emballage | Luftpolsterfolie,Paketband | plástico bolha,fita de embalagem
+fan | ventilatore | ventilador | ventilateur | Ventilator | ventilador
+heater,space heater | stufetta,termoventilatore | calefactor,estufa | radiateur d'appoint,chauffage | Heizlüfter,Heizgerät | aquecedor
+safe | cassaforte | caja fuerte | coffre-fort | Tresor,Safe | cofre
+fire extinguisher | estintore | extintor | extincteur | Feuerlöscher | extintor de incêndio
+smoke detector | rilevatore di fumo | detector de humo | détecteur de fumée | Rauchmelder | detector de fumaça
+mirror | specchio | espejo | miroir | Spiegel | espelho
+insect repellent,mosquito repellent | repellente,antizanzare | repelente de mosquitos | anti-moustique | Mückenschutz | repelente de mosquitos
+[season]
+Christmas decorations,christmas ornaments,baubles,xmas | decorazioni di Natale,palline di Natale,addobbi natalizi | adornos de Navidad,bolas de Navidad,decoración navideña | décorations de Noël,boules de Noël | Weihnachtsdeko,Weihnachtskugeln,Weihnachtsschmuck | enfeites de Natal,bolas de Natal,decoração de Natal
+string lights,fairy lights,christmas lights | luci di Natale,lucine,catena luminosa | luces de Navidad,guirnalda de luces | guirlande lumineuse | Lichterkette | pisca-pisca,luzes de Natal
+artificial Christmas tree,christmas tree | albero di Natale,albero di Natale finto | árbol de Navidad | sapin de Noël,sapin artificiel | Weihnachtsbaum,künstlicher Weihnachtsbaum | árvore de Natal
+wrapping paper,gift wrap | carta da regalo | papel de regalo | papier cadeau | Geschenkpapier | papel de presente
+ribbon,gift bow | nastro,fiocco,nastro regalo | cinta de regalo,lazo | ruban,nœud cadeau | Geschenkband,Schleife | fita de presente,laço
+gift,present | regalo | regalo | cadeau | Geschenk | presente
+balloons | palloncini | globos | ballons de baudruche | Luftballons | balões,bexigas
+party supplies,birthday candles,party decorations | articoli per feste,candeline,festoni | artículos de fiesta,velas de cumpleaños | articles de fête,bougies d'anniversaire | Partyzubehör,Geburtstagskerzen | artigos de festa,velas de aniversário
+Halloween costume,costume | costume di Halloween,costume di Carnevale,maschera | disfraz | déguisement | Kostüm,Verkleidung | fantasia
+Easter decorations,easter eggs | decorazioni di Pasqua,uova di Pasqua | adornos de Pascua,huevos de Pascua | décorations de Pâques,œufs de Pâques | Osterdeko,Ostereier | enfeites de Páscoa,ovos de Páscoa
+flag | bandiera | bandera | drapeau | Fahne,Flagge | bandeira
+[leisure]
+playing cards,deck of cards | carte da gioco,mazzo di carte | cartas,baraja,naipes | cartes à jouer,jeu de cartes | Spielkarten,Kartenspiel | baralho,cartas de jogar
+board game | gioco da tavolo,gioco di società | juego de mesa | jeu de société | Brettspiel,Gesellschaftsspiel | jogo de tabuleiro
+puzzle,jigsaw puzzle | puzzle | rompecabezas,puzle | puzzle | Puzzle | quebra-cabeça
+dice | dadi da gioco,dado da gioco | dados | dés | Würfel | dados
+toy,toys | giocattolo,giocattoli | juguete,juguetes | jouet,jouets | Spielzeug | brinquedo,brinquedos
+toy car | macchinina | coche de juguete,carrito | petite voiture | Spielzeugauto | carrinho de brinquedo
+building blocks,lego | mattoncini,lego,costruzioni | bloques de construcción,lego | briques de construction,lego | Bausteine,Lego,Klemmbausteine | blocos de montar,lego
+stuffed animal,teddy bear,plush toy | peluche,orsacchiotto | peluche,oso de peluche | peluche,ours en peluche | Kuscheltier,Teddybär,Stofftier | bicho de pelúcia,ursinho
+doll | bambola | muñeca | poupée | Puppe | boneca
+ball,football,soccer ball,basketball | palla,pallone | pelota,balón | ballon,balle | Ball,Fußball | bola
+tennis racket,racket | racchetta da tennis,racchetta | raqueta | raquette | Tennisschläger,Schläger | raquete
+dumbbell,weights | manubri,pesi | mancuerna,pesas | haltères | Hantel,Gewichte | halteres,pesos
+yoga mat,exercise mat | tappetino da yoga,tappetino | esterilla de yoga,tapete de yoga | tapis de yoga | Yogamatte | tapete de yoga
+jump rope,resistance band | corda per saltare,elastico fitness | cuerda para saltar,banda elástica | corde à sauter,bande élastique | Springseil,Fitnessband | corda de pular,faixa elástica
+bicycle helmet,helmet,bike helmet | casco,casco da bici | casco,casco de bicicleta | casque de vélo,casque | Fahrradhelm,Helm | capacete,capacete de bicicleta
+bike lock | lucchetto della bici,antifurto per bici | candado de bicicleta | antivol vélo | Fahrradschloss | cadeado de bicicleta
+bicycle pump,bike pump,~inflate a tire | pompa della bici,pompa,~gonfiare una gomma | bomba de bicicleta,inflador,~inflar una rueda | pompe à vélo,~gonfler un pneu | Luftpumpe,Fahrradpumpe,~Reifen aufpumpen | bomba de bicicleta,~encher o pneu
+bicycle | bicicletta,bici | bicicleta,bici | vélo | Fahrrad | bicicleta,bike
+skis,ski poles,snowboard | sci,bastoncini da sci,snowboard | esquís,tabla de snowboard | skis,bâtons de ski,snowboard | Ski,Skistöcke,Snowboard | esquis,snowboard
+ski goggles,swimming goggles | maschera da sci,occhialini da nuoto | gafas de esquí,gafas de natación | masque de ski,lunettes de natation | Skibrille,Schwimmbrille | óculos de esqui,óculos de natação
+sled | slitta,slittino | trineo | luge | Schlitten | trenó
+tent | tenda da campeggio | tienda de campaña,carpa | tente | Zelt | barraca,tenda de camping
+sleeping bag | sacco a pelo | saco de dormir | sac de couchage | Schlafsack | saco de dormir
+fishing rod,fishing tackle | canna da pesca,attrezzatura da pesca | caña de pescar,aparejos de pesca | canne à pêche,matériel de pêche | Angel,Angelzubehör | vara de pescar,material de pesca
+binoculars | binocolo | prismáticos,binoculares | jumelles | Fernglas | binóculo
+guitar | chitarra | guitarra | guitare | Gitarre | violão,guitarra
+musical instrument,violin,flute,harmonica | strumento musicale,violino,flauto,armonica | instrumento musical,violín,flauta,armónica | instrument de musique,violon,flûte,harmonica | Musikinstrument,Geige,Flöte,Mundharmonika | instrumento musical,violino,flauta,gaita
+vinyl record,cd,dvd | disco in vinile,cd,dvd | disco de vinilo,cd,dvd | disque vinyle,cd,dvd | Schallplatte,CD,DVD | disco de vinil,cd,dvd
+paint tubes,watercolors,art supplies | colori a tempera,acquerelli,materiale artistico | pinturas,acuarelas,material de arte | tubes de peinture,aquarelles,matériel de dessin | Farbtuben,Wasserfarben,Malsachen | tintas,aquarelas,material de arte
+darts | freccette | dardos | fléchettes | Dartpfeile | dardos
+picnic blanket,cooler,cool bag | coperta da picnic,borsa frigo | manta de picnic,nevera portátil,hielera | couverture de pique-nique,glacière | Picknickdecke,Kühltasche | toalha de piquenique,cooler,bolsa térmica
+beach towel,snorkel,beach umbrella | telo mare,maschera da sub,ombrellone | toalla de playa,snorkel,sombrilla | serviette de plage,masque de plongée,parasol | Strandtuch,Schnorchel,Sonnenschirm | toalha de praia,snorkel,guarda-sol
+[garden]
+watering can | annaffiatoio | regadera | arrosoir | Gießkanne | regador
+garden hose | tubo da giardino,canna dell'acqua | manguera | tuyau d'arrosage | Gartenschlauch | mangueira
+pruning shears,secateurs,garden shears | cesoie,forbici da potatura | tijeras de podar | sécateur | Gartenschere,Astschere | tesoura de poda
+metal shears,tin snips | cesoie per lamiera | tijeras para chapa | cisaille à tôle | Blechschere | tesoura para chapa
+garden trowel,shovel,spade | paletta da giardino,pala,vanga | pala de jardín,pala | pelle de jardin,pelle | Gartenschaufel,Spaten,Schaufel | pá de jardinagem,pá
+rake | rastrello | rastrillo de jardín | râteau | Rechen,Harke | rastelo,ancinho
+flower pot,plant pot | vaso da fiori,portavaso | maceta,tiesto | pot de fleurs | Blumentopf | vaso de planta
+seeds | semi | semillas | graines | Samen,Saatgut | sementes
+gardening gloves | guanti da giardinaggio | guantes de jardinería | gants de jardinage | Gartenhandschuhe | luvas de jardinagem
+axe,hatchet | ascia,accetta | hacha | hache | Axt,Beil | machado
+barbecue tools,charcoal | attrezzi per barbecue,carbonella | utensilios de barbacoa,carbón | ustensiles de barbecue,charbon de bois | Grillbesteck,Holzkohle | utensílios de churrasco,carvão
+[car]
+jumper cables,~start a dead car battery | cavi per batteria,cavi di avviamento | cables de arranque,pinzas de batería | câbles de démarrage | Starthilfekabel,Überbrückungskabel | cabos para bateria,cabo de chupeta
+ice scraper | raschietto per ghiaccio,raschiaghiaccio | rascador de hielo | grattoir à givre | Eiskratzer | raspador de gelo
+car jack | cric | gato del coche | cric de voiture | Wagenheber | macaco de carro
+phone holder,car mount | supporto per telefono,porta cellulare | soporte para móvil,soporte de celular | support de téléphone | Handyhalterung | suporte para celular
+motor oil | olio motore | aceite de motor | huile moteur | Motoröl | óleo de motor
+[kids]
+baby bottle | biberon | biberón,mamadera | biberon | Babyflasche | mamadeira
+pacifier,dummy | ciuccio | chupete,chupón | tétine,sucette | Schnuller | chupeta
+diapers,nappies | pannolini | pañales | couches | Windeln | fraldas
+baby clothes | vestitini,vestiti da neonato | ropa de bebé | vêtements de bébé | Babykleidung | roupa de bebê
+stroller,pram | passeggino | cochecito,carriola | poussette | Kinderwagen | carrinho de bebê
+[pets]
+dog leash,dog collar | guinzaglio,collare | correa del perro,collar del perro | laisse,collier de chien | Hundeleine,Halsband | coleira,guia de cachorro
+pet toy,pet bowl,pet food | gioco per cani,ciotola del cane,cibo per animali | juguete para mascotas,comedero,comida para mascotas | jouet pour animaux,gamelle,croquettes | Haustierspielzeug,Futternapf,Tierfutter | brinquedo de pet,comedouro,ração
+pet carrier | trasportino | transportín | caisse de transport | Transportbox | caixa de transporte

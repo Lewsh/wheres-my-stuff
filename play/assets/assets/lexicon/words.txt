@@ -1,0 +1,43 @@
+# Words that describe things, translated to English so a sentence in any language can reach the English text encoder.
+# en | it | es | fr | de | pt     (commas separate forms)
+[color]
+black | nero,nera,neri,nere | negro,negra,negros,negras | noir,noire,noirs,noires | schwarz,schwarze,schwarzer,schwarzes,schwarzen,schwarzem | preto,preta,pretos,pretas
+white | bianco,bianca,bianchi,bianche | blanco,blanca,blancos,blancas | blanc,blanche,blancs,blanches | weiß,weiße,weißer,weißes,weißen,weiss,weisse,weisser,weisses | branco,branca,brancos,brancas
+gray,grey | grigio,grigia,grigi,grigie | gris,grises | gris,grise,grises | grau,graue,grauer,graues,grauen | cinza,cinzas
+red | rosso,rossa,rossi,rosse | rojo,roja,rojos,rojas | rouge,rouges | rot,rote,roter,rotes,roten,rotem | vermelho,vermelha,vermelhos,vermelhas
+blue | blu,azzurro,azzurra,azzurri,azzurre | azul,azules | bleu,bleue,bleus,bleues | blau,blaue,blauer,blaues,blauen,blauem | azul,azuis
+green | verde,verdi | verde,verdes | vert,verte,verts,vertes | grün,grüne,grüner,grünes,grünen | verde,verdes
+yellow | giallo,gialla,gialli,gialle | amarillo,amarilla,amarillos,amarillas | jaune,jaunes | gelb,gelbe,gelber,gelbes,gelben | amarelo,amarela,amarelos,amarelas
+orange | arancione,arancioni | naranja,naranjas,anaranjado | orange | orange,orangefarben | laranja
+purple | viola | morado,morada,violeta | violet,violette | lila,violett | roxo,roxa
+pink | rosa | rosa,rosado,rosada | rose,roses | rosa,pink | rosa,cor-de-rosa
+brown | marrone,marroni | marrón,marrones,café | marron,brun,brune | braun,braune,brauner,braunes,braunen | marrom,marrons
+gold,golden | dorato,dorata,oro,dorati | dorado,dorada,oro | doré,dorée,or | gold,golden,goldene,goldener | dourado,dourada
+silver | argento,argentato,argentata | plateado,plateada,plata | argent,argenté,argentée | silber,silbern,silberne,silberner | prata,prateado,prateada
+transparent,clear | trasparente,trasparenti | transparente,transparentes | transparent,transparente | durchsichtig,transparent | transparente
+[shape]
+small,little,tiny | piccolo,piccola,piccoli,piccole,piccolino | pequeño,pequeña,pequeños,pequeñas,chico | petit,petite,petits,petites | klein,kleine,kleiner,kleines,kleinen | pequeno,pequena,pequenos,pequenas
+big,large | grande,grandi,grosso,grossa | grande,grandes | grand,grande,gros,grosse | groß,große,großer,großes,großen | grande,grandes
+long | lungo,lunga,lunghi,lunghe | largo,larga,largos,largas | long,longue,longs,longues | lang,lange,langer,langes,langen | comprido,comprida,longo,longa
+short | corto,corta,corti,corte | corto,corta | court,courte | kurz,kurze,kurzer,kurzes | curto,curta
+round | rotondo,rotonda,tondo,tonda | redondo,redonda | rond,ronde | rund,runde,runder,rundes | redondo,redonda
+thin | sottile,sottili | fino,fina,delgado,delgada | fin,fine,mince | dünn,dünne,dünner,dünnes | fino,fina
+striped | a righe,rigato | a rayas | rayé,rayée | gestreift,gestreifte | listrado,listrada
+[material]
+wooden | di legno,legno,in legno | de madera,madera | en bois,bois | aus holz,holz,hölzern | de madeira,madeira
+metal | di metallo,metallo,in metallo | de metal,metal,metálico | en métal,métal | aus metall,metall | de metal,metal
+plastic | di plastica,plastica,in plastica | de plástico,plástico | en plastique,plastique | aus plastik,plastik,kunststoff | de plástico,plástico
+leather | di pelle,pelle,cuoio,in pelle | de cuero,cuero,de piel | en cuir,cuir | aus leder,leder | de couro,couro
+glass | di vetro,vetro | de vidrio,vidrio,de cristal | en verre | aus glas | de vidro,vidro
+rubber | di gomma | de goma | en caoutchouc | aus gummi | de borracha
+paper | di carta,carta | de papel,papel | en papier,papier | aus papier,papier | de papel,papel
+[part]
+handle | manico,impugnatura | mango,asa | manche,poignée | griff | cabo,alça
+lid | coperchio | tapa | couvercle | deckel | tampa
+with | con,col,dal,dalla | con | avec,au,à | mit | com
+old | vecchio,vecchia,vecchi,vecchie | viejo,vieja,antiguo,antigua | vieux,vieille,ancien,ancienne | alt,alte,alter,altes,alten | velho,velha,antigo,antiga
+new | nuovo,nuova | nuevo,nueva | nouveau,nouvelle | neu,neue,neuer,neues | novo,nova
+broken | rotto,rotta | roto,rota | cassé,cassée | kaputt,kaputte | quebrado,quebrada
+spare | di scorta,di ricambio | de repuesto,de recambio | de rechange | ersatz | reserva,de reposição
+[stop]
+where,wheres,where's,is,are,was,my,the,a,an,of,for,to,in,on,at,did,do,does,have,has,i,we,put,left,leave,find,show,me,some,any,that,this,those,these,which,what,whats,what's,it,its,and,or,please,can,you,our,something,anything,thing,stuff,one,ones,already,own,got,need,use,used,am,looking,look,see,from,there,been,had | dove,dov'è,dov,è,e,ho,messo,messa,messi,messe,il,lo,la,i,gli,le,l,un,uno,una,del,dello,della,dei,degli,delle,di,da,dal,dalla,per,mio,mia,miei,mie,che,cosa,qualcosa,quello,quella,quelli,quelle,questo,questa,sono,sta,stanno,trovare,trova,cerca,cerco,abbiamo,lasciato,lasciata,nel,nella,in,a,al,alla,su,si,c'è,ci,già,serve,usare,mi | dónde,donde,está,están,esta,este,he,puesto,dejé,deje,puse,el,la,los,las,un,una,unos,unas,mi,mis,de,del,para,que,qué,algo,ese,esa,esos,esas,aquel,aquella,busco,buscar,encontrar,tengo,hay,en,a,al,y,o,se,lo,me,ya | où,ou,est,sont,ai,j'ai,j,mis,mise,le,la,les,l,un,une,des,du,de,d,mon,ma,mes,pour,que,quoi,quelque,chose,ce,cet,cette,ces,cherche,chercher,trouver,trouve,avons,avez,dans,en,à,au,aux,et,je,me,y,il,a,déjà,qui | wo,ist,sind,habe,hab,ich,wir,haben,mein,meine,meinen,meiner,meines,der,die,das,den,dem,des,ein,eine,einen,einer,eines,für,zum,zur,zu,was,etwas,hingelegt,gelegt,getan,finde,finden,suche,suchen,in,im,am,auf,und,oder,dieser,diese,dieses,mir,schon,gibt,es,um,womit,man | onde,está,estão,eu,coloquei,deixei,pus,guardei,o,a,os,as,um,uma,uns,umas,meu,minha,meus,minhas,de,do,da,dos,das,para,que,quê,algo,alguma,coisa,aquele,aquela,esse,essa,este,esta,procuro,procurar,encontrar,achar,tenho,temos,tem,no,na,nos,nas,em,e,é,ao,cadê,já
